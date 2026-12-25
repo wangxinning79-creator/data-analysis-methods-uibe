@@ -1,0 +1,8 @@
+# 运行 code/01～05 只需要前三个
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+# 生成 PDF 报告与指南时需要（06/07）
+pypdf>=5.0
+pymupdf>=1.24
+markdown>=3.5

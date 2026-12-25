@@ -1,0 +1,10 @@
+﻿列名,清洗前缺失,仅置NaN后缺失,填补后缺失
+Survived,0,0,0
+Pclass,0,1,0
+Sex,0,0,0
+Age,90,98,0
+SibSp,0,1,0
+Parch,0,3,0
+Fare,0,6,0
+Cabin,346,346,346
+Embarked,0,3,0

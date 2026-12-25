@@ -1,0 +1,19 @@
+{
+  "model": "gru_raw",
+  "family": "因果GRU状态空间模型",
+  "seed": 20261221,
+  "in_channels": 6,
+  "hidden": 160,
+  "layers": 2,
+  "dropout": 0.15,
+  "params": 235681,
+  "best_epoch": 55,
+  "best_val_mae": 0.6370688080787659,
+  "train_mae_at_best": 0.6334841988012154,
+  "val_mae": 0.6370688080787659,
+  "val_rmse": 0.8106923699378967,
+  "test_mae": 0.6324040293693542,
+  "test_rmse": 0.8065282702445984,
+  "epochs_run": 60,
+  "notes": "Trained with train-only split; test_holdout = internal 1,368 samples; test = test_x."
+}

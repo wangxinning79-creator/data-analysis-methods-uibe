@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-21",
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 26 Model 36 Stepping 0, AuthenticAMD",
+  "cpu_count": 20,
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.10.0",
+  "pandas": "3.1.2",
+  "matplotlib": "3.11.2",
+  "statsmodels": "0.15.0",
+  "torch": "2.16.0+cpu",
+  "cuda_available": false,
+  "seed_main": 20261221,
+  "seed_second_gru": 20261222,
+  "split": "80/10/10 random sample-level; seed 20261221",
+  "n_train": 10938,
+  "n_val": 1367,
+  "n_internal_test": 1368,
+  "n_submission": 3389,
+  "metrics": "MAE primary; RMSE secondary"
+}

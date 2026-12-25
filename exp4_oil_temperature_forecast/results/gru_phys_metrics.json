@@ -1,0 +1,20 @@
+{
+  "model": "gru_phys",
+  "family": "因果GRU状态空间模型",
+  "seed": 20261222,
+  "in_channels": 20,
+  "hidden": 160,
+  "layers": 2,
+  "dropout": 0.15,
+  "params": 242401,
+  "best_epoch": 39,
+  "best_val_mae": 0.6496450901031494,
+  "train_mae_at_best": 0.6438681331777686,
+  "val_mae": 0.6496450901031494,
+  "val_rmse": 0.827747642993927,
+  "test_mae": 0.6493987441062927,
+  "test_rmse": 0.8272585868835449,
+  "epochs_run": 41,
+  "status": "training stopped after epoch 41; best-validation weights from epoch 39 restored",
+  "stopped_after_epoch": 41
+}

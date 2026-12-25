@@ -1,0 +1,9 @@
+{
+  "model": "extratrees_raw",
+  "family": "\u591a\u8f93\u51faExtraTrees",
+  "val_mae": 3.4689192879812714,
+  "val_rmse": 4.403327597260137,
+  "test_mae": 3.416070517788566,
+  "test_rmse": 4.354952173126272,
+  "sec": 16.560510635375977
+}

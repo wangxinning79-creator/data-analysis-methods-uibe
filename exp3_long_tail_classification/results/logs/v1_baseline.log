@@ -1,0 +1,45 @@
+========================================================================
+V1 基线：像素级 KNN / 逻辑回归
+========================================================================
+train (378, 3072), 类别计数 [56, 100, 42, 10, 24, 13, 18, 8, 75, 32]
+
+[1] KNN 超参数扫描（k × 平衡指数）
+  k= 1 class_power=0.0 → Macro-F1 0.2206 ± 0.0111 (0s)
+  k= 1 class_power=0.5 → Macro-F1 0.2206 ± 0.0111 (0s)
+  k= 1 class_power=1.0 → Macro-F1 0.2206 ± 0.0111 (0s)
+  k= 3 class_power=0.0 → Macro-F1 0.2204 ± 0.0083 (0s)
+  k= 3 class_power=0.5 → Macro-F1 0.2206 ± 0.0114 (0s)
+  k= 3 class_power=1.0 → Macro-F1 0.2002 ± 0.0116 (0s)
+  k= 5 class_power=0.0 → Macro-F1 0.2120 ± 0.0192 (0s)
+  k= 5 class_power=0.5 → Macro-F1 0.1965 ± 0.0164 (0s)
+  k= 5 class_power=1.0 → Macro-F1 0.1870 ± 0.0114 (0s)
+  k= 7 class_power=0.0 → Macro-F1 0.2101 ± 0.0154 (0s)
+  k= 7 class_power=0.5 → Macro-F1 0.2304 ± 0.0190 (0s)
+  k= 7 class_power=1.0 → Macro-F1 0.1965 ± 0.0092 (0s)
+  k=11 class_power=0.0 → Macro-F1 0.1863 ± 0.0092 (0s)
+  k=11 class_power=0.5 → Macro-F1 0.2116 ± 0.0135 (0s)
+  k=11 class_power=1.0 → Macro-F1 0.1979 ± 0.0033 (0s)
+  k=15 class_power=0.0 → Macro-F1 0.1764 ± 0.0095 (0s)
+  k=15 class_power=0.5 → Macro-F1 0.1844 ± 0.0111 (0s)
+  k=15 class_power=1.0 → Macro-F1 0.1799 ± 0.0163 (0s)
+  最优 KNN: k=7, class_power=0.5, Macro-F1=0.2304
+
+[2] 多项逻辑回归扫描（C × 是否类别平衡），3 次重复选参
+  C=0.003  balanced=False → Macro-F1 0.2569 ± 0.0063 (19s)
+  C=0.003  balanced=True  → Macro-F1 0.2742 ± 0.0043 (11s)
+  C=0.01   balanced=False → Macro-F1 0.2571 ± 0.0069 (21s)
+  C=0.01   balanced=True  → Macro-F1 0.2759 ± 0.0160 (15s)
+  C=0.03   balanced=False → Macro-F1 0.2555 ± 0.0108 (20s)
+  C=0.03   balanced=True  → Macro-F1 0.2642 ± 0.0251 (17s)
+  C=0.1    balanced=False → Macro-F1 0.2525 ± 0.0078 (17s)
+  C=0.1    balanced=True  → Macro-F1 0.2459 ± 0.0194 (16s)
+  C=1.0    balanced=False → Macro-F1 0.2401 ± 0.0145 (9s)
+  C=1.0    balanced=True  → Macro-F1 0.2432 ± 0.0226 (6s)
+  最优逻辑回归: C=0.01, balanced=True；在 5 次重复上重跑
+  逻辑回归 Macro-F1=0.2778 ± 0.0117
+
+--- V1 汇总 ---
+KNN (k=7, 平衡指数=0.5)                    Macro-F1 0.2304 ± 0.0190 | Acc 0.3519 | BAcc 0.2652
+多项逻辑回归 (C=0.01, balanced=True)         Macro-F1 0.2778 ± 0.0117 | Acc 0.4101 | BAcc 0.3027
+V1 采用：多项逻辑回归 (C=0.01, balanced=True)
+done.

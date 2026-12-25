@@ -1,0 +1,26 @@
+{
+  "target_mean": 36.879119873046875,
+  "target_std": 7.530698776245117,
+  "target_median": 36.86189270019531,
+  "target_min": 12.125140190124512,
+  "target_max": 73.2197494506836,
+  "adjacent_abs_diff_mean": 0.6757698655128479,
+  "within_sample_std_mean": 4.556319236755371,
+  "between_sample_mean_std": 5.769922733306885,
+  "autocorr_lag1": 0.993050989839644,
+  "autocorr_lag24": 0.587752376499947,
+  "autocorr_lag48": 0.40999717726702345,
+  "future_high_mode_fraction": 0.493231033179746,
+  "sample_has_future_switch_fraction": 0.34849703795801945,
+  "future_switch_mean_per_sample": 0.4320193081255028,
+  "mode_conditional": {
+    "-1": {
+      "mean": 32.661563873291016,
+      "median": 32.173709869384766
+    },
+    "1": {
+      "mean": 41.21244430541992,
+      "median": 40.92694091796875
+    }
+  }
+}

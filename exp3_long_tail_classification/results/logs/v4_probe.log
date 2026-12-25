@@ -1,0 +1,60 @@
+========================================================================
+V3/V4：ImageNet 预训练特征 + 线性探测
+========================================================================
+device: cpu
+  [resnet18@96] 特征 (378, 512) / (378, 512)，耗时 5.1s
+  resnet18          @96  C=0.01  → Macro-F1 0.4760 ± 0.0332
+  resnet18          @96  C=0.1   → Macro-F1 0.4723 ± 0.0159
+  resnet18          @96  C=1.0   → Macro-F1 0.4554 ± 0.0181
+  resnet18          @96  C=10.0  → Macro-F1 0.4504 ± 0.0201
+  → 最优 resnet18@96: C=0.01, Macro-F1=0.4760
+  [resnet18@128] 特征 (378, 512) / (378, 512)，耗时 8.0s
+  resnet18          @128 C=0.01  → Macro-F1 0.4783 ± 0.0151
+  resnet18          @128 C=0.1   → Macro-F1 0.4710 ± 0.0300
+  resnet18          @128 C=1.0   → Macro-F1 0.4514 ± 0.0350
+  resnet18          @128 C=10.0  → Macro-F1 0.4543 ± 0.0281
+  → 最优 resnet18@128: C=0.01, Macro-F1=0.4783
+  [resnet18@160] 特征 (378, 512) / (378, 512)，耗时 11.4s
+  resnet18          @160 C=0.01  → Macro-F1 0.4764 ± 0.0119
+  resnet18          @160 C=0.1   → Macro-F1 0.4789 ± 0.0124
+  resnet18          @160 C=1.0   → Macro-F1 0.4590 ± 0.0232
+  resnet18          @160 C=10.0  → Macro-F1 0.4583 ± 0.0235
+  → 最优 resnet18@160: C=0.1, Macro-F1=0.4789
+  [resnet18@224] 特征 (378, 512) / (378, 512)，耗时 22.3s
+  resnet18          @224 C=0.01  → Macro-F1 0.4609 ± 0.0162
+  resnet18          @224 C=0.1   → Macro-F1 0.4559 ± 0.0148
+  resnet18          @224 C=1.0   → Macro-F1 0.4389 ± 0.0136
+  resnet18          @224 C=10.0  → Macro-F1 0.4192 ± 0.0177
+  → 最优 resnet18@224: C=0.01, Macro-F1=0.4609
+  [resnet34@224] 特征 (378, 512) / (378, 512)，耗时 36.9s
+  resnet34          @224 C=0.01  → Macro-F1 0.4940 ± 0.0094
+  resnet34          @224 C=0.1   → Macro-F1 0.4889 ± 0.0136
+  resnet34          @224 C=1.0   → Macro-F1 0.4828 ± 0.0042
+  resnet34          @224 C=10.0  → Macro-F1 0.4785 ± 0.0131
+  → 最优 resnet34@224: C=0.01, Macro-F1=0.4940
+  [efficientnet_b0@224] 特征 (378, 1280) / (378, 1280)，耗时 24.5s
+  efficientnet_b0   @224 C=0.01  → Macro-F1 0.4722 ± 0.0150
+  efficientnet_b0   @224 C=0.1   → Macro-F1 0.4649 ± 0.0149
+  efficientnet_b0   @224 C=1.0   → Macro-F1 0.4592 ± 0.0182
+  efficientnet_b0   @224 C=10.0  → Macro-F1 0.4535 ± 0.0216
+  → 最优 efficientnet_b0@224: C=0.01, Macro-F1=0.4722
+  [mobilenet_v3_large@224] 特征 (378, 960) / (378, 960)，耗时 20.9s
+  mobilenet_v3_large@224 C=0.01  → Macro-F1 0.4938 ± 0.0152
+  mobilenet_v3_large@224 C=0.1   → Macro-F1 0.4950 ± 0.0149
+  mobilenet_v3_large@224 C=1.0   → Macro-F1 0.5021 ± 0.0159
+  mobilenet_v3_large@224 C=10.0  → Macro-F1 0.5022 ± 0.0188
+  → 最优 mobilenet_v3_large@224: C=10.0, Macro-F1=0.5022
+
+V4 最优：mobilenet_v3_large@224 C=10.0  Macro-F1=0.5022 ± 0.0188
+          backbone  size     C  dim  macro_f1      std
+mobilenet_v3_large   224 10.00  960  0.502180 0.018764
+mobilenet_v3_large   224  1.00  960  0.502126 0.015863
+mobilenet_v3_large   224  0.10  960  0.494988 0.014883
+          resnet34   224  0.01  512  0.493982 0.009429
+mobilenet_v3_large   224  0.01  960  0.493828 0.015246
+          resnet34   224  0.10  512  0.488882 0.013571
+          resnet34   224  1.00  512  0.482809 0.004173
+          resnet18   160  0.10  512  0.478896 0.012406
+          resnet34   224 10.00  512  0.478483 0.013098
+          resnet18   128  0.01  512  0.478292 0.015104
+done.

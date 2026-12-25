@@ -1,0 +1,252 @@
+[
+  {
+    "model": "global_mean",
+    "family": "基线",
+    "val_mae": 6.08974552154541,
+    "val_rmse": 7.544119358062744,
+    "test_mae": 6.087651252746582,
+    "test_rmse": 7.50355863571167
+  },
+  {
+    "model": "global_median",
+    "family": "基线",
+    "val_mae": 6.089588165283203,
+    "val_rmse": 7.544096946716309,
+    "test_mae": 6.088195323944092,
+    "test_rmse": 7.503927230834961
+  },
+  {
+    "model": "future_mode_mean",
+    "family": "基线（有效模式）",
+    "val_mae": 4.930600643157959,
+    "val_rmse": 6.182653427124023,
+    "test_mae": 4.85767126083374,
+    "test_rmse": 6.118510723114014
+  },
+  {
+    "model": "future_mode_median",
+    "family": "基线（有效模式）",
+    "val_mae": 4.917247772216797,
+    "val_rmse": 6.189252853393555,
+    "test_mae": 4.844517707824707,
+    "test_rmse": 6.127472877502441
+  },
+  {
+    "model": "ridge_linear",
+    "family": "线性ARX岭回归",
+    "alpha": 100,
+    "val_mae": 1.8645025491714478,
+    "val_rmse": 2.4907948970794678
+  },
+  {
+    "model": "ridge_linear",
+    "family": "线性ARX岭回归",
+    "alpha": 300,
+    "val_mae": 1.8470492362976074,
+    "val_rmse": 2.4703056812286377
+  },
+  {
+    "model": "ridge_linear",
+    "family": "线性ARX岭回归",
+    "alpha": 1000,
+    "val_mae": 1.831362247467041,
+    "val_rmse": 2.449669122695923
+  },
+  {
+    "model": "ridge_linear",
+    "family": "线性ARX岭回归",
+    "alpha": 3000,
+    "val_mae": 1.8378989696502686,
+    "val_rmse": 2.4492287635803223
+  },
+  {
+    "model": "ridge_linear",
+    "family": "线性ARX岭回归",
+    "alpha": 10000,
+    "val_mae": 1.9112498760223389,
+    "val_rmse": 2.514878988265991
+  },
+  {
+    "model": "ridge_linear_selected",
+    "family": "线性ARX岭回归",
+    "alpha": 1000,
+    "val_mae": 1.831362247467041,
+    "val_rmse": 2.449669122695923,
+    "test_mae": 1.8438011407852173,
+    "test_rmse": 2.4612553119659424
+  },
+  {
+    "model": "poly12",
+    "family": "非线性ARX岭回归",
+    "n_channels": 12,
+    "alpha": 300,
+    "val_mae": 1.0746742486953735,
+    "val_rmse": 1.3760322332382202
+  },
+  {
+    "model": "poly12",
+    "family": "非线性ARX岭回归",
+    "n_channels": 12,
+    "alpha": 1000,
+    "val_mae": 1.072253704071045,
+    "val_rmse": 1.371353030204773
+  },
+  {
+    "model": "poly12",
+    "family": "非线性ARX岭回归",
+    "n_channels": 12,
+    "alpha": 3000,
+    "val_mae": 1.1260391473770142,
+    "val_rmse": 1.4347478151321411
+  },
+  {
+    "model": "poly12_selected",
+    "family": "非线性ARX岭回归",
+    "n_channels": 12,
+    "alpha": 1000,
+    "val_mae": 1.072253704071045,
+    "val_rmse": 1.371353030204773,
+    "test_mae": 1.084202527999878,
+    "test_rmse": 1.3954086303710938
+  },
+  {
+    "model": "poly15",
+    "family": "非线性ARX岭回归",
+    "n_channels": 15,
+    "alpha": 300,
+    "val_mae": 1.0602763891220093,
+    "val_rmse": 1.3498425483703613
+  },
+  {
+    "model": "poly15",
+    "family": "非线性ARX岭回归",
+    "n_channels": 15,
+    "alpha": 500,
+    "val_mae": 1.0541338920593262,
+    "val_rmse": 1.341688871383667
+  },
+  {
+    "model": "poly15",
+    "family": "非线性ARX岭回归",
+    "n_channels": 15,
+    "alpha": 1000,
+    "val_mae": 1.054174542427063,
+    "val_rmse": 1.3402050733566284
+  },
+  {
+    "model": "poly15",
+    "family": "非线性ARX岭回归",
+    "n_channels": 15,
+    "alpha": 3000,
+    "val_mae": 1.1076719760894775,
+    "val_rmse": 1.4033960103988647
+  },
+  {
+    "model": "poly15_selected",
+    "family": "非线性ARX岭回归",
+    "n_channels": 15,
+    "alpha": 500,
+    "val_mae": 1.0541338920593262,
+    "val_rmse": 1.341688871383667,
+    "test_mae": 1.0655852556228638,
+    "test_rmse": 1.3650118112564087
+  },
+  {
+    "model": "poly18",
+    "family": "非线性ARX岭回归",
+    "n_channels": 18,
+    "alpha": 300,
+    "val_mae": 1.0367218255996704,
+    "val_rmse": 1.3222112655639648
+  },
+  {
+    "model": "poly18",
+    "family": "非线性ARX岭回归",
+    "n_channels": 18,
+    "alpha": 500,
+    "val_mae": 1.0275676250457764,
+    "val_rmse": 1.3107401132583618
+  },
+  {
+    "model": "poly18",
+    "family": "非线性ARX岭回归",
+    "n_channels": 18,
+    "alpha": 750,
+    "val_mae": 1.0238388776779175,
+    "val_rmse": 1.3057055473327637
+  },
+  {
+    "model": "poly18",
+    "family": "非线性ARX岭回归",
+    "n_channels": 18,
+    "alpha": 1000,
+    "val_mae": 1.0245964527130127,
+    "val_rmse": 1.306177020072937
+  },
+  {
+    "model": "poly18",
+    "family": "非线性ARX岭回归",
+    "n_channels": 18,
+    "alpha": 1500,
+    "val_mae": 1.0332155227661133,
+    "val_rmse": 1.3158726692199707
+  },
+  {
+    "model": "poly18",
+    "family": "非线性ARX岭回归",
+    "n_channels": 18,
+    "alpha": 2000,
+    "val_mae": 1.0466678142547607,
+    "val_rmse": 1.3318586349487305
+  },
+  {
+    "model": "poly18",
+    "family": "非线性ARX岭回归",
+    "n_channels": 18,
+    "alpha": 3000,
+    "val_mae": 1.079816222190857,
+    "val_rmse": 1.3723193407058716
+  },
+  {
+    "model": "poly18_selected",
+    "family": "非线性ARX岭回归",
+    "n_channels": 18,
+    "alpha": 750,
+    "val_mae": 1.0238388776779175,
+    "val_rmse": 1.3057055473327637,
+    "test_mae": 1.0380799770355225,
+    "test_rmse": 1.3310179710388184
+  },
+  {
+    "model": "quadratic_all27",
+    "family": "非线性ARX岭回归（过完备对照）",
+    "n_channels": 27,
+    "alpha": 300,
+    "val_mae": 1.3210816383361816,
+    "val_rmse": 1.6896820068359375
+  },
+  {
+    "model": "quadratic_all27",
+    "family": "非线性ARX岭回归（过完备对照）",
+    "n_channels": 27,
+    "alpha": 1000,
+    "val_mae": 1.258023738861084,
+    "val_rmse": 1.610831379890442
+  },
+  {
+    "model": "quadratic_all27",
+    "family": "非线性ARX岭回归（过完备对照）",
+    "n_channels": 27,
+    "alpha": 3000,
+    "val_mae": 1.2449554204940796,
+    "val_rmse": 1.5899215936660767
+  },
+  {
+    "model": "quadratic_all27",
+    "family": "非线性ARX岭回归（过完备对照）",
+    "n_channels": 27,
+    "alpha": 10000,
+    "val_mae": 1.3551303148269653,
+    "val_rmse": 1.7161883115768433
+  }
+]

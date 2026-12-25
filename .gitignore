@@ -1,0 +1,34 @@
+# Python / editor caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.vscode/
+.idea/
+
+# Local secrets
+.env
+
+# Large generated assets and archives
+*.zip
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+models/
+work/
+results/features/
+results/oof/
+
+# Course data and private labels: never commit
+data/raw/
+titanic_student_train_polluted.csv
+titanic_student_test_polluted.csv
+titanic_train_features.csv
+titanic_test_features.csv
+*ground_truth*
+verified_labels*
+reference_kaggle*
+submit_A_*
+submit_B_*

@@ -1,0 +1,6 @@
+{
+  "knn_acc_pretrained": 0.5583508771929824,
+  "knn_acc_pixel": 0.3940350877192983,
+  "silhouette_pca50_pretrained": -0.05761674791574478,
+  "silhouette_pca50_pixel": -0.06473726779222488
+}

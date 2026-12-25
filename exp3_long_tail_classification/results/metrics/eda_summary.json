@@ -1,0 +1,109 @@
+{
+  "n_train": 378,
+  "n_test": 378,
+  "class_counts": [
+    56,
+    100,
+    42,
+    10,
+    24,
+    13,
+    18,
+    8,
+    75,
+    32
+  ],
+  "class_names": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "class_names_cn": [
+    "飞机",
+    "汽车",
+    "鸟",
+    "猫",
+    "鹿",
+    "狗",
+    "青蛙",
+    "马",
+    "船",
+    "卡车"
+  ],
+  "imbalance_ratio": 12.5,
+  "majority": 100,
+  "minority": 8,
+  "majority_class": "汽车",
+  "minority_class": "马",
+  "gini": 0.4825,
+  "effective_num": [
+    54.5,
+    95.2,
+    41.2,
+    10.0,
+    23.7,
+    12.9,
+    17.8,
+    8.0,
+    72.3,
+    31.5
+  ],
+  "pixel_mean": 126.72,
+  "pixel_std": 60.57,
+  "gray_range": [
+    0.0,
+    255.0
+  ],
+  "fisher_ratio": 0.1102,
+  "centroid_acc_pixel": 0.3624,
+  "centroid_acc_hog": 0.5979,
+  "silhouette_pixel": -0.0632,
+  "silhouette_hog": -0.0245,
+  "train_test_pixel_shift": 0.0225,
+  "hog_dim": 324,
+  "top_similar_pairs_hog": [
+    {
+      "a": "猫",
+      "b": "青蛙",
+      "sim_pixel": 0.735,
+      "sim_hog": 0.603
+    },
+    {
+      "a": "鸟",
+      "b": "鹿",
+      "sim_pixel": 0.708,
+      "sim_hog": 0.656
+    },
+    {
+      "a": "猫",
+      "b": "鹿",
+      "sim_pixel": 0.637,
+      "sim_hog": 0.658
+    },
+    {
+      "a": "鹿",
+      "b": "青蛙",
+      "sim_pixel": 0.635,
+      "sim_hog": 0.744
+    },
+    {
+      "a": "狗",
+      "b": "青蛙",
+      "sim_pixel": 0.623,
+      "sim_hog": 0.683
+    },
+    {
+      "a": "猫",
+      "b": "狗",
+      "sim_pixel": 0.622,
+      "sim_hog": 0.823
+    }
+  ]
+}

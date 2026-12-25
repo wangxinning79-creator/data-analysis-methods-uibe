@@ -1,0 +1,13 @@
+{
+  "model": "hist_gradient_boosting",
+  "family": "逐步长直推梯度提升树",
+  "features": 243,
+  "max_iter": 250,
+  "learning_rate": 0.06,
+  "max_leaf_nodes": 31,
+  "val_mae": 1.3555856943130493,
+  "val_rmse": 1.7316606044769287,
+  "test_mae": 1.3630768060684204,
+  "test_rmse": 1.7477757930755615,
+  "train_time_sec": 608.9601736068726
+}

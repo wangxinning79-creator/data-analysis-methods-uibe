@@ -1,0 +1,21 @@
+{
+  "age_by_group": {
+    "1|female": 32.0,
+    "1|male": 36.5,
+    "2|female": 29.5,
+    "2|male": 29.5,
+    "3|female": 22.5,
+    "3|male": 24.0
+  },
+  "age_global": 28.0,
+  "fare_by_class": {
+    "1": 55.67085,
+    "2": 13.0,
+    "3": 8.05
+  },
+  "fare_global": 14.5,
+  "pclass_mode": 3.0,
+  "embarked_mode": "S",
+  "sibsp_median": 0.0,
+  "parch_median": 0.0
+}

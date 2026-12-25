@@ -1,0 +1,175 @@
+[
+  {
+    "model": "global_median",
+    "family": "基线",
+    "val_mae": 6.089588165283203,
+    "val_rmse": 7.544096946716309,
+    "test_mae": 6.088195323944092,
+    "test_rmse": 7.503927230834961,
+    "id": "global_median"
+  },
+  {
+    "model": "future_mode_median",
+    "family": "基线（有效模式）",
+    "val_mae": 4.917247772216797,
+    "val_rmse": 6.189252853393555,
+    "test_mae": 4.844517707824707,
+    "test_rmse": 6.127472877502441,
+    "id": "future_mode_median"
+  },
+  {
+    "model": "ridge_linear_selected",
+    "family": "线性ARX岭回归",
+    "alpha": 1000,
+    "val_mae": 1.831362247467041,
+    "val_rmse": 2.449669122695923,
+    "test_mae": 1.8438011407852173,
+    "test_rmse": 2.4612553119659424,
+    "id": "ridge_linear"
+  },
+  {
+    "model": "poly12_selected",
+    "family": "非线性ARX岭回归",
+    "n_channels": 12,
+    "alpha": 1000,
+    "val_mae": 1.072253704071045,
+    "val_rmse": 1.371353030204773,
+    "test_mae": 1.084202527999878,
+    "test_rmse": 1.3954086303710938,
+    "id": "poly12"
+  },
+  {
+    "model": "poly15_selected",
+    "family": "非线性ARX岭回归",
+    "n_channels": 15,
+    "alpha": 500,
+    "val_mae": 1.0541338920593262,
+    "val_rmse": 1.341688871383667,
+    "test_mae": 1.0655852556228638,
+    "test_rmse": 1.3650118112564087,
+    "id": "poly15"
+  },
+  {
+    "model": "poly18_selected",
+    "family": "非线性ARX岭回归",
+    "n_channels": 18,
+    "alpha": 750,
+    "val_mae": 1.0238388776779175,
+    "val_rmse": 1.3057055473327637,
+    "test_mae": 1.0380799770355225,
+    "test_rmse": 1.3310179710388184,
+    "id": "poly18"
+  },
+  {
+    "model": "quadratic_all27",
+    "family": "非线性ARX岭回归（过完备对照）",
+    "n_channels": 27,
+    "alpha": 3000,
+    "val_mae": 1.2449554204940796,
+    "val_rmse": 1.5899215936660767,
+    "id": "quadratic_overcomplete"
+  },
+  {
+    "model": "extratrees_raw",
+    "family": "多输出ExtraTrees",
+    "val_mae": 3.4689192879812714,
+    "val_rmse": 4.403327597260137,
+    "test_mae": 3.416070517788566,
+    "test_rmse": 4.354952173126272,
+    "sec": 16.560510635375977,
+    "id": "extratrees_raw"
+  },
+  {
+    "model": "hist_gradient_boosting",
+    "family": "逐步长直推梯度提升树",
+    "features": 243,
+    "max_iter": 250,
+    "learning_rate": 0.06,
+    "max_leaf_nodes": 31,
+    "val_mae": 1.3555856943130493,
+    "val_rmse": 1.7316606044769287,
+    "test_mae": 1.3630768060684204,
+    "test_rmse": 1.7477757930755615,
+    "train_time_sec": 608.9601736068726,
+    "id": "hgb"
+  },
+  {
+    "model": "mlp_raw",
+    "family": "MLP",
+    "val_mae": 1.2582706212997437,
+    "val_rmse": 1.6220163106918335,
+    "test_mae": 1.257124423980713,
+    "test_rmse": 1.6178370714187622,
+    "id": "mlp_raw"
+  },
+  {
+    "model": "mlp_poly18",
+    "family": "MLP",
+    "val_mae": 1.126394271850586,
+    "val_rmse": 1.4241410493850708,
+    "test_mae": 1.1410151720046997,
+    "test_rmse": 1.4499599933624268,
+    "id": "mlp_poly18"
+  },
+  {
+    "model": "gru_raw",
+    "family": "因果GRU状态空间模型",
+    "seed": 20261221,
+    "in_channels": 6,
+    "hidden": 160,
+    "layers": 2,
+    "dropout": 0.15,
+    "params": 235681,
+    "best_epoch": 55,
+    "best_val_mae": 0.6370688080787659,
+    "train_mae_at_best": 0.6334841988012154,
+    "val_mae": 0.6370688080787659,
+    "val_rmse": 0.8106923699378967,
+    "test_mae": 0.6324040293693542,
+    "test_rmse": 0.8065282702445984,
+    "epochs_run": 60,
+    "notes": "Trained with train-only split; test_holdout = internal 1,368 samples; test = test_x.",
+    "id": "gru_raw"
+  },
+  {
+    "model": "gru_phys",
+    "family": "因果GRU状态空间模型",
+    "seed": 20261222,
+    "in_channels": 20,
+    "hidden": 160,
+    "layers": 2,
+    "dropout": 0.15,
+    "params": 242401,
+    "best_epoch": 39,
+    "best_val_mae": 0.6496450901031494,
+    "train_mae_at_best": 0.6438681331777686,
+    "val_mae": 0.6496450901031494,
+    "val_rmse": 0.827747642993927,
+    "test_mae": 0.6493987441062927,
+    "test_rmse": 0.8272585868835449,
+    "epochs_run": 41,
+    "status": "training stopped after epoch 41; best-validation weights from epoch 39 restored",
+    "stopped_after_epoch": 41,
+    "id": "gru_phys"
+  },
+  {
+    "id": "ensemble",
+    "model": "ensemble",
+    "family": "双 GRU 验证集加权集成",
+    "val_mae": 0.6333195567131042,
+    "val_rmse": 0.8066331148147583,
+    "test_mae": 0.6300976872444153,
+    "test_rmse": 0.8036636114120483,
+    "weights": {
+      "gru_raw": 0.6805500000000001,
+      "gru_phys": 0.3194499999999999,
+      "poly18": 0.0
+    },
+    "gru_error_corr": 0.9471210489705312,
+    "ridge_blend": {
+      "gru_only_val": 0.6333195567131042,
+      "best_val": 0.6333195567131042,
+      "best_ridge_weight": 0.0
+    }
+  }
+]

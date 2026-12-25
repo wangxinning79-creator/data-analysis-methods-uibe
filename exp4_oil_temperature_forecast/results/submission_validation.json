@@ -1,0 +1,19 @@
+{
+  "path": "submission.csv",
+  "bytes": 3273626,
+  "sha256": "61bdd4d3184c7efeeb24dce3987166d52e8cd60d09ec20e7691118f988d62a89",
+  "encoding": "UTF-8 (no BOM)",
+  "header_exact": true,
+  "data_rows": 3389,
+  "columns": 97,
+  "total_prediction_cells": 325344,
+  "sample_id_min": 0,
+  "sample_id_max": 3388,
+  "duplicate_ids": 0,
+  "missing_values": 0,
+  "all_finite": true,
+  "min_prediction": 14.790442,
+  "max_prediction": 64.269691,
+  "mean_prediction": 36.88264149588435,
+  "max_abs_rounding_error_vs_model": 4.999999987376214e-07
+}
